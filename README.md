@@ -12,8 +12,8 @@ These patches contain only the changes. To use them, you need your own copy of t
 
 | Version | Patch |
 | --- | --- |
-| GameCube | [Battle Stadium D.O.N (GameCube) English v1.0.xdelta](<Battle Stadium D.O.N (GameCube) English v1.0.xdelta>) |
-| PlayStation 2 | [Battle Stadium D.O.N (PS2) English v1.0.xdelta](<Battle Stadium D.O.N (PS2) English v1.0.xdelta>) |
+| GameCube | [Battle Stadium D.O.N (GameCube) English.xdelta](<Battle Stadium D.O.N (GameCube) English.xdelta>) |
+| PlayStation 2 | [Battle Stadium D.O.N (PS2) English.xdelta](<Battle Stadium D.O.N (PS2) English.xdelta>) |
 
 ## What's translated
 
