@@ -12,7 +12,7 @@ These patches contain only the changes. To use them, you need your own copy of t
 
 | Version | Patch |
 | --- | --- |
-| GameCube | [Battle Stadium D.O.N (GameCube) English.xdelta](https://github.com/AkikoKumagara/BattleStadiumDON-English/releases/latest/#:~:text=Battle%2EStadium%2ED%2EO%2EN%2EGameCube%2EEnglish%2Exdelta) |
+| GameCube | [Battle Stadium D.O.N (GameCube) English.xdelta](https://github.com/AkikoKumagara/BattleStadiumDON-English/releases/latest/download/Battle%2EStadium%2ED%2EO%2EN%2EGameCube%2EEnglish%2Exdelta) |
 | PlayStation 2 | [Battle Stadium D.O.N (PS2) English.xdelta](<Battle Stadium D.O.N (PS2) English.xdelta>) |
 
 ## What's translated
